@@ -16,7 +16,7 @@ As you have probably already thought, not all computer monitors have a 4:3 scree
 When you use a value for a position that is <0 or >1, the position will be placed outside the region. This is a big problem for people who don't have the same monitor resolution as the monitor the dialog author had because, as mentioned before, the red box differs in size. Placing a control at x=1.1 may be just a little bit right of the red box for some people and completely off the screen for other people. This really becomes apparent with different UI scales.
 
 ## "SafeZone"
-SafeZone positions are a work-around to the problems described above. SafeZone positions are available as variables. The commands available are: safeZoneX, safeZoneY, safeZoneW, safeZoneH, safeZoneXAbs, and safeZoneWAbs. If you were to print the values of the values, you might find that some are negative numbers. However, they are all still percentages for the red box. For instance, -1.3 == -130%.
+SafeZone positions are a work-around to the problems described above. SafeZone positions are available as commands. The commands available are: safeZoneX, safeZoneY, safeZoneW, safeZoneH, safeZoneXAbs, and safeZoneWAbs. If you were to print the values of the commands, you might find that some are negative numbers. However, they are all still percentages for the red box. For instance, -1.3 == -130%.
 
 ### SafeZoneX
 The percentage such that safeZoneX is equal to the left side of the computer monitor. Wiki documentation [here](https://community.bistudio.com/wiki/safeZoneX).
