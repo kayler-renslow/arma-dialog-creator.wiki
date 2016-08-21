@@ -37,7 +37,7 @@ The percentage such that safeZoneH is equal to the height of the computer monito
 ## UI Scale
 The available UI scales/sizes are: "Very Small", "Small", "Medium", "Large", and "Very Large". Each of the UI sizes will dictate the size of the Absolute Coordinate Region. Below, you will see two images. The first image is of two controls (green and blue static controls) with UI scale = 'Small'. The second image is with UI scale = 'Large'.
 The green control has `x=0; y=0; w=1; h=1;` for position values.  
-The blue control has `x=safeZoneX + safeZoneW * 0.14270834; y=safeZoneY + safeZoneH * 0.2; w=safeZoneW * 0.41145834; h=safeZoneH * 0.55;` for position values.
+The blue control has `x=safeZoneX + safeZoneW * 0.16770834; y=safeZoneY + safeZoneH * 0.12777778; w=safeZoneW * 0.41145834; h=safeZoneH * 0.55;` for position values.
 
 ### "Small" UI Scale
 ![small ui scale](http://i.imgur.com/IoL3JuH.png)
