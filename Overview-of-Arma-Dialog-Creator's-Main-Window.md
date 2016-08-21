@@ -9,7 +9,7 @@ In the center, you can see the Controls Editor. The red box is where the [Absolu
 If you want to learn about how to use the Controls Editor, [visit this place](Controls Editor).
 
 ## Controls Tree View
-Along the right side of the main window, you can see 2 white areas. The top one is the Tree View for the background controls. The bottom one is for the main controls. Both Tree View's have the option to hide all controls. 
+Along the right side of the main window, you can see 2 white areas. The top one is the Tree View for the background controls. The bottom one is for the main controls. Both Tree View's have the option to hide all controls. In between the two Tree View's is a horizontal bar. If you drag that, you can resize the Tree View's such that one is bigger than the other.
 
 If you want to learn about how to use the Controls Tree View, [visit this place](Controls Tree View).
 
