@@ -15,3 +15,10 @@ The Macro Type determines what Control Properties can use the Macro. A Control P
 The Macro value will be used as a Control Property's value. Any updates to the Macro's value will also happen to all linked Control Property values.
 
 ## Macro Comment
+A Macro comment can be anything (usually used to describe what it's for). A Macro comment will be placed next to the exported header #define.
+
+Example:
+```c++
+//This is the Macro comment
+#define MACRO_KEY macroValue
+```
