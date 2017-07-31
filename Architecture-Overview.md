@@ -7,3 +7,5 @@ Here is a very brief description of Arma Dialog Creator's architecture. Each hea
 ### ControlProperty ("Control Properties")
 
 ### SerializableValue ("Control Property Value" or just "Property Value")
+
+### PropertyType ("Property Type")
