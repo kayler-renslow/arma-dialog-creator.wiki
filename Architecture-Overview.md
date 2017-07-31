@@ -1,15 +1,20 @@
 Here is a very brief description of Arma Dialog Creator's architecture. Each header describes a Java class with a user-friendly name in quotes.
 
-## ArmaDisplay ("Arma Dialog", "Arma Display", or just "Dialog")
+## ArmaDisplay
+> "Arma Dialog", "Arma Display", or just "Dialog"
 
-## ArmaControl ("Arma Control" or just "Control")
+## ArmaControl
+> "Arma Control" or "Control"
+
 An Arma Control is a control that is used for an dialog. It will always have a `type` Control Property as well as `x`, `y`, `w`, and `h`.
 
 An Arma Control also has all the functionality of a Control Class.
 
 When an Arma Control extends/inherits from a Control Class, the Control Properties will be matched by name; it doesn't matter if a Control Class marks a Control Property as optional or required. This inheritance "rule" also applies to nested Control Classes.
 
-## ControlClass ("Control Class")
+## ControlClass
+> "Control Class"
+
 A Control Class has 4 characteristics:
 1. Required Control Properties
     * These **must** have a value assigned.
@@ -52,8 +57,11 @@ Take note that `MyClass` is also extending `SomeOtherClass` (this is what the ':
 Also, it can be noted that `MyClass` and `SomeOtherClass` have 1 Control Property in common: `property1`. Because `MyClass` has `property1` explicitly defined, `MyClass` will **not** inherit from `SomeOtherClass`. This is called overriding (`MyClass` is overriding `property1`). Because `MyClass` has `property1` overridden, `property1` will have `3.1415` as the value instead of `0` (`0` is `SomeOtherClass.property1`'s value).
 
 
-## ControlProperty ("Control Properties")
+## ControlProperty
+> "Control Property"
 
-## SerializableValue ("Control Property Value" or just "Property Value")
+## SerializableValue
+> "Control Property Value" or "Property Value"
 
-## PropertyType ("Property Type")
+## PropertyType
+> "Property Type"
