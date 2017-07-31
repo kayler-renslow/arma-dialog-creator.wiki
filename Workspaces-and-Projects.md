@@ -20,7 +20,7 @@ WORKSPACE_DIRECTORY
 ├── Project2/
 │   └── project.xml   
 ```
-Because a Workspace can have multiple Projects, it may be necessary to share images or [Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#controlclass-control-classes). Workspaces offer this functionality and you can learn more detail below.
+Because a Workspace can have multiple Projects, it may be necessary to share images or [Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#controlclass). Workspaces offer this functionality and you can learn more detail below.
 
 ### .adc Directory
 The `.adc` directory stores things important to the Workspace. It is also the place where converted PAA images are cached. In other words: if a Project converts a PAA image, it will be stored in `WORKSPACE_DIR/.adc/resources/`. 
@@ -29,7 +29,7 @@ The `.adc` directory stores things important to the Workspace. It is also the pl
 
 The `.adc` directory also holds temporary files that may be created from importing a description.ext. The temporary files are stored in `WORKSPACE_DIR/.adc/temp`.
 
-Finally, the `.adc` directory also stores [Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#controlclass-control-classes) that can be mutated across all Projects in the Workspace. There can also be Control Classes local only to individual Projects as well. The described Control Classes are stored in `WORKSPACE_DIRECTORY/.adc/custom_controls.xml`. If you'd like, you can copy and paste that file to other Workspaces as well.
+Finally, the `.adc` directory also stores [Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#controlclass) that can be mutated across all Projects in the Workspace. There can also be Control Classes local only to individual Projects as well. The described Control Classes are stored in `WORKSPACE_DIRECTORY/.adc/custom_controls.xml`. If you'd like, you can copy and paste that file to other Workspaces as well.
 
 ## Project
 As mentioned before, a Project is stored in a Workspace. Every Project has its own save file named `project.xml`. This file contains all information about the dialog, export configurations, and misc settings. 
