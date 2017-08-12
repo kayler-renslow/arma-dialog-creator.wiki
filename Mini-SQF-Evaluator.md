@@ -3,7 +3,7 @@ The Mini SQF Evaluator is a very, very limited SQF parser and evaluator. It exis
 **This evaluator is not intended, and will never be intended, to be a fully implemented SQF parser and evaluator.**
 
 ## Commands Supported
-Less than 1% of Arma 3's SQF are supported. Here are some of the commands supported (case sensitivity doesn't matter):
+Less than 1% of Arma 3's SQF are supported. Here are all of the commands supported (case sensitivity doesn't matter):
 
 * min
 * max
