@@ -1,4 +1,3 @@
-## About
 The Mini SQF Evaluator is a very, very limited SQF parser and evaluator. It exists for only 2 reasons: header preprocessor and to assist in evaluating primitive expressions like `1+1` and `9*safezonex`.
 
 **This evaluator is not intended, and will never be intended, to be a fully implemented SQF parser and evaluator.**
