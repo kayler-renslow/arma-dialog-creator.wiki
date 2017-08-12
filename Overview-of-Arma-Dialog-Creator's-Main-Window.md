@@ -1,6 +1,6 @@
 Right off the bat, you can see this is nothing like you've ever experience in creating dialogs for Arma 3. This is intentional. Arma Dialog Creator is designed to give a new experience with creating dialogs; it is designed to remove as much dependence from header files as possible and get you working on what's important: THE DIALOG.
 
-![arma dialog creator main window](http://i.imgur.com/KZpYruC.png)
+![arma dialog creator main window](http://i.imgur.com/qrlwTwB.png)
 
 ## Controls Editor
 In the center, you can see the Controls Editor. The red box is where the [Absolute Coordinate Region](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Arma-Control-Positions) is located. The canvas colors (selecting, grid color, absolute coordinate region box color, and canvas background color) can be changed via View->Change Colors.
