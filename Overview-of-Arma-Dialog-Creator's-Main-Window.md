@@ -1,4 +1,3 @@
-# The View
 Right off the bat, you can see this is nothing like you've ever experience in creating dialogs for Arma 3. This is intentional. Arma Dialog Creator is designed to give a new experience with creating dialogs; it is designed to remove as much dependence from header files as possible and get you working on what's important: THE DIALOG.
 
 ![arma dialog creator main window](http://i.imgur.com/KZpYruC.png)
