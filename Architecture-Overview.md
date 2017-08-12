@@ -60,8 +60,40 @@ Also, it can be noted that `MyClass` and `SomeOtherClass` have 1 Control Propert
 ## ControlProperty
 > "Control Property"
 
+
 ## SerializableValue
 > "Control Property Value" or "Property Value"
 
+
 ## PropertyType
 > "Property Type"
+A Property Type determines how a SerializableValue is edited (it determines the editor). A Property Type also determines how a SerializableValue is exported to header. For example, the String Property Type has quotes surrounding the SerializableValue upon export. Below are a few of the Property Types that have clarification to how the application handles them.
+
+### Conversion
+
+
+### Raw
+"Raw" Property Type means what ever the SerializableValue's value is, that is what is exported. A SerializableValue with Raw Property Type can often make the application perform in weird manners; An example of this is: if x,y,w, or h have a Raw value, the Control will not change it's location when the screen resizes or when x, y, w, or h are changed.
+
+Example output: suppose we have a ControlProperty `x` with a SerializableValue `{1,MACRO`, then the exported version would be `x={1,MACRO;`. Notice how the exporter doesn't care at all that the written value makes no sense.
+
+### Integer and Floating Point Number
+An Integer is a number without a decimal point (i.e. -1,0,1,2 but not 1.1 or -0.1). A Floating Point Number is any number. It can have a decimal point.
+
+Both of these types can have some SQF inside them. The amount of SQF is very limited and evaluation of the SQF is magnitudes slower than Arma 3. You can read more about Arma Dialog Creator's Mini SQF Evaluator [here](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Mini-SQF-Evaluator).
+
+### Array
+An Array is an array of Raw SerializableValues (see Raw Property Type above). There is no "nested" array feature, however, you can just write a nested array in one of the array's values.
+
+### Image
+An Image Property Type is equivalent to a String. This Property Type exists to have a specialized editor for locating image files (.png, .paa). With this Property Type, there is also the added functionality that you can have a value be equal to a file path anywhere on your computer and the Project exporter will output a relative path where the anchor point is the export directory.
+
+For example, suppose we have an image located at `C:\Users\User\image.paa` and the export directory (the folder where the project is being exported to) is located at `C:Users\User\ArmaDialogCreatorExport\`. The Project exporter would then export this value: `../image.paa`.
+
+**Note on the path relativism:** if you have the export directory on a different drive than drive where the image is at, the path can't be made relative (i.e. can't have a relative path from C:\Users\ to D:\Dir).
+
+### SQF
+SQF Property Type is equivalent to String. This Property Type is to help make it clear that the String contains SQF code that will be evaluated.
+
+### Control Style
+Control Style is equivalent to Integer or Floating Point Number. However, it is very hard to communicate what `style=144+2048;` means. It is even harder to decipher what `style=2192;` stands for! This problem is solved by given the Control Property `style` its own type. So, instead of reading `144+2048`, you can read it as `Picture, Keep Aspect Ratio` and have documentation on each style as well.
