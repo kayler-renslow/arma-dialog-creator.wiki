@@ -2,6 +2,7 @@ Here is a very brief description of Arma Dialog Creator's architecture. Each hea
 
 ## ArmaDisplay
 > "Arma Dialog", "Arma Display", or just "Dialog"
+A Dialog is the result of exporting a Project. A Dialog contains 2 sets of Controls: one set is called Background Controls, and the other is called Main Controls or just "Controls".
 
 ## ArmaControl
 > "Arma Control" or "Control"
