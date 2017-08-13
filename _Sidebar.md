@@ -1,12 +1,13 @@
 ## Workspaces and Projects
 * [Workspaces and Projects](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Workspaces-and-Projects)
 * [Creating/loading Projects](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Create,-Open,-and-Import-a-Project)
+* [Project Exporting](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Project-Exporting)
 
 ## Technical
 * [Architecture Overview](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview)
 * [Arma Control Positions](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Arma-Control-Positions)
 * [Macros](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Macros)
-* **TODO**[Custom Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Custom-Control-Classes)
+* [Custom Control Classes](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Custom-Control-Classes)
 
 ## GUI
 * [Main Window](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Overview-of-Arma-Dialog-Creator's-Main-Window)
