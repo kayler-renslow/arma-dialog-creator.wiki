@@ -4,16 +4,16 @@
 * A Macro can only have 1 [Property Type](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#propertytype).
 * A Macro is synonymous with a header define (`#define MACRO_KEY macroValue`)
 
-## Macro Key
+### Macro Key
 The Macro's key is all caps (to prevent PreProcessor related issues).
 
-## Macro Type
+### Macro Type
 The Macro Type determines what Control Properties can use the Macro. A Control Property can only use a Macro if the types match.
 
-## Macro Value
+### Macro Value
 The Macro value will be used as a Control Property's value. Any updates to the Macro's value will also happen to all linked Control Property values.
 
-## Macro Comment
+### Macro Comment
 A Macro comment can be anything (usually used to describe what it's for). A Macro comment will be placed next to the exported header #define.
 
 Example:
