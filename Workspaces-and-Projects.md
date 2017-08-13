@@ -1,4 +1,3 @@
-## TL;DR
 * A **Workspace** is simply a directory containing a set of **Projects**.
 * A **Project** contains a *single* dialog.
 * A Workspace can be thought of as a split-up `description.ext` file. However, a Workspace contains a lot more information than just Projects/dialogs.
