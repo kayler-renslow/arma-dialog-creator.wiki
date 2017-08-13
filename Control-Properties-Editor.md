@@ -18,7 +18,7 @@ When a Control Property's value is undefined ("NULL"), the editor will often loo
 ### Inherited
 ![inherited value editor](http://i.imgur.com/xqGv7JG.png)
 
-The Control Property editor 
+The Control Property editor will have disabled input and will be tinted blue when its Control Property is using inheritance.
 
 ### Raw
 ![raw value editor](http://i.imgur.com/bA0D4Ey.png)
