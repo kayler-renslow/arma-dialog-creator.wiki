@@ -41,7 +41,7 @@ Set the Control Property's value to a [Macro](https://github.com/kayler-renslow/
 #### Toggle Raw Value
 With this option, you can convert the value into a [Raw](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#raw) value (or convert it back from one).
 
-### Clear Value
+#### Clear Value
 Use this option to set the Control Property's value to NULL.
 
 #### Inherit
