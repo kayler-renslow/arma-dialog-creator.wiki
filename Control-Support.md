@@ -20,3 +20,5 @@
     * Has required & optional properties configurable, but lacks all most all of the visual implementation
 * id=16 - "Shortcut Button"
     * Fully supported
+* id=43 - "X Slider"
+    * Fully Supported
