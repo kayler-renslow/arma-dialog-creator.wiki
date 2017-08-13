@@ -13,7 +13,7 @@
 * [Main Window](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Overview-of-Arma-Dialog-Creator's-Main-Window)
 * [Controls Editor](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Controls-Editor)
 * [Controls Tree View](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Controls-Tree-View)
-* **TODO** [Control Properties Editor](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Control-Properties-Editor)
+* [Control Properties Editor](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Control-Properties-Editor)
 * [Arma Preview Window](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Arma-Preview-Window)
 * [Configuring Directories](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Configuring-Directories)
 
