@@ -1,4 +1,4 @@
-## Absolute Coordinate Region
+### Absolute Coordinate Region
 In Arma 3, **all** control positions are percentages rather than pixel values. If we say `x=0;` for a control, that control's position is at 0%. "What does that mean?", you may be asking. Below, you can see an image of the Controls Editor with no controls. The red box is the "Absolute Coordinate Region" and this is what determines where 0% and 100% reside.
 
 The Absolute Coordinate Region will always have a 4:3 screen ratio and will always be centered. Depending on your screen resolution, the scale of this red box will shrink or increase in size. As you may guess though, x=0 will always be the left side of the box, y=0 will always be at the top of the box, x=1 will always be at the right side of the box, and y=1 will always be at the bottom of the box.
