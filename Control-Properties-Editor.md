@@ -38,6 +38,12 @@ Will set the value to what it was at project load.
 #### Set to Macro
 Set the Control Property's value to a [Macro](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Macros).
 
+#### Toggle Raw Value
+With this option, you can convert the value into a [Raw](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Architecture-Overview#raw) value (or convert it back from one).
+
+### Clear Value
+Use this option to set the Control Property's value to NULL.
+
 #### Inherit
 **(only appears when Control has an extend class)**  
 Will set the Control Property's value to the extend class's value. This will have no effect if the Control Property doesn't exist in the extend class.
