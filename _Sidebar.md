@@ -15,10 +15,10 @@
 * [Controls Tree View](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Controls-Tree-View)
 * [Control Properties Editor](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Control-Properties-Editor)
 * [Arma Preview Window](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Arma-Preview-Window)
-* [Configuring Directories](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Configuring-Directories)
-### Popups
+### Specific Popups
 * [New Control](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Creating-a-New-Control)
 * [String Table Editor](https://github.com/kayler-renslow/arma-dialog-creator/wiki/String-Table-Editor)
+* [Configuring Directories](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Configuring-Directories)
 
 ## Misc
 * [Mini SQF Evaluator](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Mini-SQF-Evaluator)
