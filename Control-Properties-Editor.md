@@ -7,6 +7,8 @@ In the Control Properties Editor, you can edit each of a Control's [Control Prop
 
 This GUI element is used for editing Custom Control Classes and a Control's Control Properties. The Editor Pane consists of all of the Control Property Editors needed for each Control Property. It also has a place for editing Nested Control Classes.
 
+You can view documentation for each of the Control Properties by hovering the mouse over the menu button that contains the property name.
+
 ## Control Property Editor
 A Control Property Editor is a single GUI element that edits 1 Control Property.
 
