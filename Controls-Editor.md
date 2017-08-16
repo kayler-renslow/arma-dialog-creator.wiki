@@ -45,3 +45,7 @@ The following keybinds apply to moving the control as well as scaling it:
     * Disables horizontal movement
 * Hold z and x for 1 second
     * Disables the selected control(s)
+* Hold ctrl
+    * Mirror the scale
+* Hold s
+    * Performs a square scale
