@@ -23,3 +23,4 @@
 ## Misc
 * [Mini SQF Evaluator](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Mini-SQF-Evaluator)
 * [Control Support](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Control-Support)
+* [Launching &/or Compiling ADC](https://github.com/kayler-renslow/arma-dialog-creator/wiki/Launching-&-or-Compiling-ADC)
